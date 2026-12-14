@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Evaluasi KPI Kopma UNY · Mei–November 2026</title>
+<meta name="claude:search" content="Dashboard interaktif evaluasi KPI empat unit usaha Kopma UNY (Minimarket, Ayam Geprek Sarjana, Oleker, Jasa & Persewaan) periode Mei–November 2026. Berisi heatmap indikator, tren volume, catatan kualitas data, dan rencana periode berikutnya. Tampilan kartu dan tab, mirip laporan dashboard bisnis.">
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--tx:#1d2320;--mu:#5d6761;--bd:#e0ddd3;--ac:#1f6f5c;--g:#2e9e5b;--y:#e3a72f;--r:#d4483b;--n:#c9c9c4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121715;--card:#1b2220;--tx:#ecefed;--mu:#9aa6a0;--bd:#2d3733;--ac:#4cc3a3;--n:#444b48}}
+:root[data-theme=dark]{--bg:#121715;--card:#1b2220;--tx:#ecefed;--mu:#9aa6a0;--bd:#2d3733;--ac:#4cc3a3;--n:#444b48}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:1000px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:26px;margin:0 0 4px;letter-spacing:-.5px}h2{font-size:18px;margin:26px 0 10px}h3{font-size:15px;margin:0 0 6px}
+.sub{color:var(--mu);margin:0 0 16px}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:8px 0;z-index:5}
+button{font:inherit;cursor:pointer;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:999px;padding:6px 14px}
+button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px 16px}
+.big{font-size:30px;font-weight:700;letter-spacing:-1px}.mu{color:var(--mu);font-size:13px}
+.sec{display:none}.sec.on{display:block}
+.sc{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}th,td{padding:6px 8px;border-bottom:1px solid var(--bd);text-align:left}
+td.c{text-align:center;padding:3px}
+.cell{display:block;width:100%;min-width:30px;height:24px;border-radius:5px}
+.G{background:var(--g)}.Y{background:var(--y)}.R{background:var(--r)}.N{background:var(--n)}
+.lg span{display:inline-flex;align-items:center;gap:5px;margin-right:12px;font-size:13px;color:var(--mu)}.lg i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;color:#fff}
+details{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px 14px;margin-bottom:8px}summary{cursor:pointer;font-weight:600}
+ul{padding-left:20px;margin:6px 0}li{margin:3px 0}
+svg text{fill:var(--mu);font-size:11px}
+.bar{height:10px;border-radius:5px;background:var(--bd);overflow:hidden;display:flex}
+.note{border-left:4px solid var(--y);background:var(--card);padding:10px 14px;border-radius:0 10px 10px 0;margin:12px 0}
+label.ck{display:block;padding:6px 0;border-bottom:1px solid var(--bd)}
+</style></head><body><div class="w">
+<h1>Evaluasi KPI Unit Usaha Kopma UNY</h1>
+<p class="sub">Mei–November 2026 · 4 unit usaha · data dari draft laporan (5 spreadsheet + 2 PDF). Angka turunan dihitung ulang dari baris indikator.</p>
+<nav id="nav"></nav>
+
+<section class="sec" id="s0">
+<div class="grid">
+<div class="card"><div class="mu">Unit-bulan Baik, Mei–Sep</div><div class="big" style="color:var(--r)">0 / 20</div><div class="mu">17 Buruk, 3 Normal</div></div>
+<div class="card"><div class="mu">Skor rata-rata Oktober</div><div class="big" style="color:var(--g)">69</div><div class="mu">2 Baik, 2 Normal</div></div>
+<div class="card"><div class="mu">Skor rata-rata November</div><div class="big" style="color:var(--y)">55</div><div class="mu">0 Baik, 3 Normal, 1 Buruk</div></div>
+<div class="card"><div class="mu">Salam kasir Buruk</div><div class="big" style="color:var(--r)">7 / 7</div><div class="mu">Minimarket &amp; AGS</div></div>
+</div>
+<h2>Status unit per bulan</h2>
+<div class="card sc"><div class="lg"><span><i class="G"></i>Baik</span><span><i class="Y"></i>Normal</span><span><i class="R"></i>Buruk</span></div><br><table id="st"></table>
+<p class="mu">Mei–Sep = % indikator Baik (hitung ulang); Okt–Nov = skor resmi PDF 0–100. Dua metode <b>tidak sebanding langsung</b>.</p></div>
+<h2>Tren volume &amp; omzet</h2>
+<div style="margin-bottom:10px" id="tb"></div>
+<div class="card"><div id="tt" style="font-weight:600"></div><div class="sc"><svg id="ch" viewBox="0 0 640 230" style="width:100%;min-width:480px"></svg></div><div class="mu" id="tn"></div></div>
+<h2>Temuan utama</h2>
+<div class="grid" id="fd"></div>
+</section>
+
+<section class="sec" id="s1">
+<div id="ub" style="margin-bottom:12px"></div>
+<div id="ui"></div>
+</section>
+
+<section class="sec" id="s2">
+<div class="note">Penilaian Okt–Nov memakai ambang yang tidak tertulis di PDF. Beberapa temuan di bawah memengaruhi keandalan perbandingan antarbulan.</div>
+<div id="dq"></div>
+</section>
+
+<section class="sec" id="s3">
+<h2>Keputusan per KPI</h2>
+<div style="margin-bottom:10px" id="fb"></div>
+<div class="card sc"><table id="kt"></table></div>
+<h2>Prinsip penyusunan KPI berikutnya</h2>
+<div class="grid" id="pr"></div>
+<h2>Checklist kesiapan <span class="mu" id="pg"></span></h2>
+<div class="bar" style="margin-bottom:8px"><div id="pb" style="background:var(--ac);width:0"></div></div>
+<div class="card" id="cl"></div>
+</section>
+</div>
+<script>
+const M=["Mei","Jun","Jul","Agu","Sep","Okt","Nov"],$=id=>document.getElementById(id);
+const COL={G:'var(--g)',Y:'var(--y)',R:'var(--r)'};
+const tabs=["Ringkasan","Per unit","Kualitas data","Rencana"];
+tabs.forEach((t,i)=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>show(i);$('nav').append(b)});
+function show(i){document.querySelectorAll('.sec').forEach((s,j)=>s.classList.toggle('on',i==j));[...$('nav').children].forEach((b,j)=>b.classList.toggle('on',i==j));try{history.replaceState(null,'','#'+['ringkasan','unit','data','rencana'][i])}catch(e){}}
+// status
+const ST={"Minimarket":["25R","38R","50R","57R","25R","50Y","56Y"],"Ayam Geprek Sarjana":["55R","55R","67Y","55R","50R","75G","50Y"],"Oleker":["43R","43R","29R","57R","57R","57Y","43R"],"Jasa & Persewaan":["75Y","38R","38R","63Y","50R","93G","71Y"]};
+let h='<tr><th>Unit</th>'+M.map(m=>'<th>'+m+'</th>').join('')+'</tr>';
+for(const u in ST)h+='<tr><td>'+u+'</td>'+ST[u].map((v,i)=>'<td class="c"><span class="cell '+v.slice(-1)+'" style="color:#fff;font-size:12px;line-height:24px;text-align:center">'+(i<5?v.slice(0,-1)+'%':'skor '+v.slice(0,-1))+'</span></td>').join('')+'</tr>';
+$('st').innerHTML=h;
+// charts
+const CH={"Minimarket: struk per bulan":{l:["Apr",...M],v:[33714,25870,21231,19515,32045,29752,30057,28217],n:"Lonjakan Agustus +64% (PKKMB), lalu mendatar ±84% dari level April. Estimasi omzet turunan: Rp784 jt (Apr) → Rp684 jt (Nov)."},
+"AGS: penjualan bersih (Rp juta)":{l:M,v:[71.4,48.1,40.7,72.8,107.4,114.7,98.9],n:"Puncak Oktober Rp114,7 jt; November −14%. Struk kurang jujur karena pesanan online mungkin tak tercetak."},
+"Oleker: struk (estimasi)":{l:M,v:[390,191,78,136,513,356,317],n:"Basis sangat kecil: −59% di Juli hanyalah 191 → 78 struk. Gunakan angka absolut."},
+"Jasa: transaksi (sebagian turunan)":{l:M,v:[48,30,5,8,21,25,22],n:"Pola musiman jelas: dasar Juli (5), pulih Agu–Okt. Dibatasi ketersediaan aset layak sewa."}};
+function draw(k){const d=CH[k],W=640,H=230,p=34,mx=Math.max(...d.v)*1.12,n=d.v.length;
+const x=i=>p+i*(W-p-14)/(n-1),y=v=>H-26-(v/mx)*(H-46);
+let s='';for(let g=0;g<=4;g++){const yy=H-26-g*(H-46)/4;s+='<line x1="'+p+'" x2="'+(W-8)+'" y1="'+yy+'" y2="'+yy+'" stroke="var(--bd)"/><text x="2" y="'+(yy+4)+'">'+Math.round(mx*g/4).toLocaleString('id-ID')+'</text>'}
+s+='<polyline fill="none" stroke="var(--ac)" stroke-width="2.5" points="'+d.v.map((v,i)=>x(i)+','+y(v)).join(' ')+'"/>';
+d.v.forEach((v,i)=>{s+='<circle cx="'+x(i)+'" cy="'+y(v)+'" r="4.5" fill="var(--ac)"><title>'+d.l[i]+': '+v.toLocaleString('id-ID')+'</title></circle><text x="'+(x(i)-10)+'" y="'+(H-8)+'">'+d.l[i]+'</text>'});
+$('ch').innerHTML=s;$('tt').textContent=k;$('tn').textContent=d.n;[...$('tb').children].forEach(b=>b.classList.toggle('on',b.textContent==k))}
+Object.keys(CH).forEach(k=>{const b=document.createElement('button');b.textContent=k.split(':')[0];b.onclick=()=>draw(k);b.title=k;$('tb').append(b);b.dataset.k=k});
+[...$('tb').children].forEach(b=>b.onclick=()=>{draw(b.dataset.k);[...$('tb').children].forEach(x=>x.classList.toggle('on',x==b))});
+draw("Minimarket: struk per bulan");$('tb').children[0].classList.add('on');
+const FD=[["Salam kasir paling bandel","Minimarket &amp; AGS Buruk 7 dari 7 bulan. Akar masalah: kasir tertentu dan beban rangkap tugas, bukan budaya seluruh tim."],["Keanggotaan jauh dari target","Minimarket 3,7–6,7%, AGS &lt;1% vs target ≥26%. Lebih mencerminkan desain target daripada kinerja."],["Volume mengikuti kalender akademik","Libur semester menekan Mei–Jul, PKKMB mendongkrak Agustus, September terlihat buruk karena “efek tebing”."],["Oleker &amp; Jasa berskala kecil","78–513 struk dan 5–30 transaksi per bulan; satu kejadian menggeser persentase puluhan poin."],["Lompatan Oktober semu","Sebagian karena metode skor baru yang lebih longgar, bukan murni perbaikan lapangan."],["Tindak lanjut nyaris kosong","Kolom rekomendasi hanya terisi dua kali sepanjang periode; temuan Buruk tak punya pemilik dan tenggat."]];
+$('fd').innerHTML=FD.map(f=>'<div class="card"><h3>'+f[0]+'</h3><div class="mu">'+f[1]+'</div></div>').join('');
+// units
+const U={"Minimarket":{k:"high-volume · 28–32 rb struk/bln",I:[["Rak pajang","RRYRRYY"],["Salam kasir","RRRRRRR"],["Kepuasan","YGGGGGG"],["Klaim promo","GRGNRRG"],["Rata-rata belanja","RGGGRGY"],["Transaksi anggota","RYRRYRR"],["Struk MoM","RRRGRYY"],["Return rate","GGGGGGG"]],
+t:["Salam: dua kasir reguler konsisten, kasir lain &amp; petugas pajang yang merangkap kasir jarang menyalam.","Rak pajang mentok di “4 rak kosong” (batas Normal), tidak pernah ≤2; Agustus kehabisan stok karena arus maba.","Anggota hanya 1.183–1.546 transaksi; pembeli lonjakan Agustus nyaris tak tercatat sebagai anggota (dugaan).","Kepuasan &amp; return rate selalu bagus tapi kurang diskriminatif; Jun–Sep tanpa total responden."],
+r:["Checklist rak 2×/hari + daftar 20–30 SKU fast-moving; pesan stok 2–3 minggu sebelum PKKMB","Salam ≤30% (Des) → ≤20% (Jan) → ≤10% (Mar), pengamatan ≥4 per kasir","Anggota bertahap 8% → 12% → 15%; meja registrasi saat PKKMB","Promo diukur dari uplift penjualan SKU, bukan jumlah klaim"]},
+"Ayam Geprek Sarjana":{k:"FnB menengah · omzet Rp40–115 jt/bln",I:[["Salam kasir","RRRRRRR"],["Penyajian &gt;5 mnt","GGGGRGG"],["Ayam di display","GGGYYRY"],["Station kotor","GYGGGGY"],["Clearing meja","GYGGGGG"],["Alat makan","GGYYYGY"],["Kepuasan","GGGGGGG"],["Klaim promo","RGGNGGR"],["Rata-rata belanja","RRGRRGY"],["Transaksi anggota","NNRRRYR"],["Struk MoM","RRRGGYR"],["Return rate","YGGGGGG"]],
+t:["Refill ayam tertinggal dari volume: struk Juli 2.072 → September 6.745; penyajian Buruk di September, ayam display Buruk 56% di Oktober.","Klaim promo 491% (Juli) akibat promo otomatis GrabFood tanpa sepengetahuan manajemen.","Alat makan “perlu servis” dicatat 3 bulan tanpa tindak lanjut.","Anggota &lt;1%: indikator tak relevan untuk makan siang cepat saji."],
+r:["Jadwal goreng per gelombang (11.30–13.30, 17.30–19.00) + PIC refill per shift","Salam singkat ≤3 detik sebagai standar jam ramai","Servis/ganti alat makan, tuntas ≤14 hari","Hapus anggota dari skor; ganti struk MoM dengan omzet nominal termasuk online"]},
+"Oleker":{k:"low-volume · 78–513 struk/bln",I:[["Salam kasir","GRRGGGG"],["Penyajian &gt;15 mnt","GGGGGGG"],["Kepuasan","YRYYYGR"],["Klaim promo","RRRNRRR"],["Rata-rata belanja","YGRRRRR"],["Struk MoM","RRRGGRR"],["Return rate","GGGGGGG"]],
+t:["Promo tak punya penonton: 6 dari 6 bulan dinilai gagal (Nov 0 dari target 30).","Kepuasan tak terbaca: n berkisar 2–30; Nov 1/30 hampir pasti anomali.","“Rata-rata belanja” di PDF tampaknya omzet bulanan (Rp3,63 jt ÷ 356 ≈ Rp10,2 rb).","Penyajian tak pernah Buruk: kurang berfungsi sebagai kontrol."],
+r:["Voucher kecil di pekan ramai kampus; target klaim 10–20/bln","Kepuasan via QR, n ≥30; verifikasi data November","Pakai angka absolut &amp; struk per hari buka, bukan MoM","Kunci definisi rata-rata belanja = omzet ÷ struk"]},
+"Jasa & Persewaan":{k:"asset-light · 5–30 transaksi/bln",I:[["Konfirmasi bayar","GGGGGYG"],["SOP identitas","GGGGGGG"],["Kualitas produk","GYYYYGG"],["Kepuasan","GGGGRGG"],["Klaim promo","RRRNRNN"],["Rata-rata belanja","GRRGGGR"],["Transaksi anggota","YRYRYGG"],["Struk MoM","GRRGGGR"]],
+t:["Hambatan utama adalah kondisi aset (penyusutan, reparasi 3 bulan beruntun), dan tak ada KPI yang mengukurnya.","Anggota melonjak 14% → 80% (Okt) tanpa catatan penyebab; perlu ditelusuri.","Responden 30 vs hanya 22–25 transaksi: tidak masuk akal tanpa penjelasan.","Nilai berulang: kualitas 11% ×4 bulan, kepuasan 90% ×3 bulan, patut dicurigai salinan."],
+r:["Tambah % aset siap sewa (≥90%) dan log perawatan (reparasi ≤14 hari)","SOP identitas jadi guardrail di luar skor","Booking absolut per bulan menggantikan MoM","Kumpulkan kepuasan saat serah terima via QR, catat n"]}};
+Object.keys(U).forEach((u,i)=>{const b=document.createElement('button');b.textContent=u;b.onclick=()=>unit(u);b.dataset.u=u;b.style.marginRight='6px';$('ub').append(b)});
+function unit(u){const d=U[u];[...$('ub').children].forEach(b=>b.classList.toggle('on',b.dataset.u==u));
+let c={G:0,Y:0,R:0,N:0};d.I.forEach(r=>[...r[1]].forEach(x=>c[x]++));const tot=c.G+c.Y+c.R;
+let t='<div class="mu" style="margin-bottom:8px">'+d.k+'</div><div class="card sc"><h3>Heatmap indikator (tekan sel untuk detail)</h3><div class="lg"><span><i class="G"></i>Baik</span><span><i class="Y"></i>Normal</span><span><i class="R"></i>Buruk</span><span><i class="N"></i>Kosong</span></div><table><tr><th></th>'+M.map(m=>'<th class="c">'+m+'</th>').join('')+'<th>% Baik</th></tr>';
+d.I.forEach(r=>{const g=[...r[1]].filter(x=>x=='G').length,v=[...r[1]].filter(x=>x!='N').length;t+='<tr><td>'+r[0]+'</td>'+[...r[1]].map((x,i)=>'<td class="c"><span class="cell '+x+'" title="'+r[0]+' · '+M[i]+': '+{G:'Baik',Y:'Normal',R:'Buruk',N:'tidak dinilai'}[x]+'"></span></td>').join('')+'<td>'+(v?Math.round(g/v*100):0)+'%</td></tr>'});
+t+='</table></div><div class="card" style="margin-top:12px"><h3>Komposisi seluruh sel dinilai</h3><div class="bar" style="height:16px"><div style="width:'+c.G/tot*100+'%;background:var(--g)"></div><div style="width:'+c.Y/tot*100+'%;background:var(--y)"></div><div style="width:'+c.R/tot*100+'%;background:var(--r)"></div></div><div class="mu">Baik '+c.G+' · Normal '+c.Y+' · Buruk '+c.R+' (dari '+tot+')</div></div>';
+t+='<div class="grid" style="margin-top:12px"><div class="card"><h3>Temuan &amp; penyebab</h3><ul>'+d.t.map(x=>'<li>'+x+'</li>').join('')+'</ul></div><div class="card"><h3>Rekomendasi</h3><ul>'+d.r.map(x=>'<li>'+x+'</li>').join('')+'</ul></div></div>';$('ui').innerHTML=t}
+unit("Minimarket");
+// data quality
+const DQ=[["Format &amp; metode berbeda","Mei–Sep: spreadsheet, hasil jumlah kejadian, ada catatan. Okt–Nov: PDF otomatis, persentase, skor 0–100, tanpa catatan dan tanpa ambang. Status unit tidak bisa dibandingkan apple-to-apple."],["Ambang baru tak terdokumentasi","Struk −9,39%, −6,12%, −5,03% berlabel Normal padahal aturan lama ≤0% = Buruk; −10,96% ke bawah Buruk, jadi ada batas tersirat ≈ −10%."],["Sampel berubah","Salam Minimarket 32 → 16; Oleker 8 → 16; penyajian AGS 8 → 16. Kejadian sama (3) dinilai Buruk di September (dari 8) tapi Baik di November (dari 16)."],["Angka antarbulan tak nyambung","Minimarket: struk Sep 29.752 vs “bulan lalu” 33.173 (pertumbuhan Okt sebenarnya ≈ +1,0%, bukan −9,39%). AGS: 6.745 vs 6.705. Oleker: +214,86% tak cocok dengan basis 513."],["Definisi rata-rata belanja","Oleker (dan kemungkinan Jasa) di PDF tampak berupa omzet bulanan, bukan rata-rata per struk. Jasa −269,57 tidak valid sebagai persen."],["Nilai berulang / anomali","Kualitas Jasa 11% ×4 bulan; kepuasan Oleker 70% ×3; kepuasan Oleker Nov 1/30; responden Jasa 30 pada 22–25 transaksi."],["Label tidak sesuai standar","Oleker salam 4 berlabel Baik (standar Normal); Jasa konfirmasi bayar 4–5 berlabel Baik; anggota Minimarket 6,7% dan 4,12% berlabel Normal padahal &lt;10% = Buruk."],["Celah &amp; tumpang tindih standar","Anggota 25–26% tak punya kategori; salam Minimarket tumpang tindih di 8; ayam display nilai 4 dan penyajian Oleker nilai 3 tak punya kategori."],["Salin-tempel","Catatan retur Minimarket salah bulan; file “Juli” berlabel Juni; catatan AGS Agu = Sep; catatan Juni Oleker = Jasa; total indikator tak cocok dengan baris."],["Tidak ada di data","Tidak ada target rupiah, omzet, atau margin resmi. Yang dievaluasi adalah realisasi terhadap ambang; omzet di sini turunan (struk × rata-rata)."]];
+$('dq').innerHTML=DQ.map(d=>'<details><summary>'+d[0]+'</summary><p class="mu" style="margin:8px 0 0">'+d[1]+'</p></details>').join('');
+// decisions
+const K=[["Salam kasir","Perketat","R","Buruk 7/7 di Minimarket &amp; AGS; ubah ke pengamatan per kasir","Minimarket, AGS, Oleker"],["Ketersediaan produk","Pertahankan &amp; pertajam","G","Penyebut jelas, jadwal cek, daftar SKU","Minimarket, AGS"],["Penyajian / konfirmasi bayar","Pertahankan","G","Hampir selalu Baik; seragamkan sampel","AGS, Oleker, Jasa"],["Kebersihan &amp; clearing","Pertahankan","G","Baik di sebagian besar bulan","AGS"],["Alat makan","Perketat tindak lanjut","R","Servis belum dieksekusi","AGS"],["Kepuasan","Sesuaikan","Y","Wajib catat total responden, n ≥30","Semua"],["Klaim promo","Ganti","B","Ganti dengan uplift/ROI promo","Semua"],["Rata-rata belanja","Sesuaikan","Y","Baseline 3 bulan, ±1%, definisi tunggal","Semua"],["Transaksi anggota","Sesuaikan / hapus","Y","Target 26% vs realisasi 0–7%","Minimarket, Jasa; AGS dihapus"],["Struk MoM","Ganti","B","Omzet nominal + angka absolut per hari","Semua"],["Return rate","Guardrail","G","Keluar dari skor","Semua"],["Kualitas produk / SOP identitas","Ganti / lengkapi","B","% aset siap sewa + log perawatan","Jasa"]];
+const FC={Pertahankan:1};let flt='Semua';
+['Semua','Perketat','Sesuaikan','Ganti','Pertahankan','Guardrail'].forEach(f=>{const b=document.createElement('button');b.textContent=f;b.style.marginRight='6px';b.onclick=()=>{flt=f;rk();[...$('fb').children].forEach(x=>x.classList.toggle('on',x==b))};if(f=='Semua')b.classList.add('on');$('fb').append(b)});
+function rk(){$('kt').innerHTML='<tr><th>KPI</th><th>Keputusan</th><th>Alasan</th><th>Unit</th></tr>'+K.filter(k=>flt=='Semua'||k[1].startsWith(flt)||(flt=='Perketat'&&k[1].startsWith('Perketat'))).map(k=>'<tr><td><b>'+k[0]+'</b></td><td><span class="tag" style="background:'+({R:'var(--r)',G:'var(--g)',Y:'#b98216',B:'var(--ac)'}[k[2]])+'">'+k[1]+'</span></td><td>'+k[3]+'</td><td>'+k[4]+'</td></tr>').join('')}rk();
+const PR=["Satu format, satu kamus KPI: rumus, sumber, sampel, ambang tanpa celah","Pembanding adil: baseline 3 bulan atau fase kalender akademik, toleransi ±1–5%","Ukuran sampel eksplisit: n ≥30, pengamatan rata per kasir/shift","Omzet nominal tiap unit (termasuk online)","Bobot sesuai dampak; indikator konstan jadi guardrail","Aturan tindak lanjut: Buruk ≥2 bulan wajib punya PIC dan tenggat","Target bertahap dan realistis","Jaga rantai data: “bulan lalu” otomatis dari laporan sebelumnya"];
+$('pr').innerHTML=PR.map((p,i)=>'<div class="card"><div class="big" style="color:var(--ac);font-size:22px">'+(i+1)+'</div>'+p+'</div>').join('');
+const CL=[["Data","Konfirmasi basis struk Minimarket (29.752 vs 33.173)"],["Data","Rekonsiliasi rantai struk AGS dan transaksi GrabFood"],["Data","Pastikan definisi rata-rata belanja Oleker &amp; Jasa"],["Data","Verifikasi anomali: kepuasan Oleker 1/30, responden Jasa 30, anggota Jasa 80%"],["Kebijakan","Putuskan metode skor tunggal dan ambang resmi"],["Kebijakan","Tuliskan ambang baru PDF Okt–Nov atau kembali ke aturan lama"],["Kebijakan","Sepakati keputusan per KPI dan paket KPI per unit"],["Pelaksanaan","Tunjuk PIC per unit, tenggat 14–30 hari"],["Pelaksanaan","Aktifkan pengamatan salam per kasir (≥4/kasir/bulan)"],["Pelaksanaan","Checklist rak &amp; ayam display; servis alat makan AGS"],["Rapat","Sepakati target kuartal berikutnya dan jadwal evaluasi bulanan"]];
+let done=new Set();$('cl').innerHTML=CL.map((c,i)=>'<label class="ck"><input type="checkbox" data-i="'+i+'"> <span class="mu">'+c[0]+' ·</span> '+c[1]+'</label>').join('');
+$('cl').onchange=e=>{const i=+e.target.dataset.i;e.target.checked?done.add(i):done.delete(i);$('pb').style.width=done.size/CL.length*100+'%';$('pg').textContent='('+done.size+'/'+CL.length+')'};$('pg').textContent='(0/'+CL.length+')';
+const hm={ringkasan:0,unit:1,data:2,rencana:3};show(hm[location.hash.slice(1)]||0);
+</script></body></html>
